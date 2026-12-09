@@ -56,6 +56,10 @@ identification = [
 all = [
     "better-actuator-models[mujoco,mjlab,identification]",
 ]
+# The bundled-parameter tests: `pytest tests`.
+test = [
+    "pytest",
+]
 
 [project.urls]
 Homepage = "https://github.com/Rhoban/bam"
